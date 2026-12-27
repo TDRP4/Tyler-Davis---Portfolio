@@ -158,6 +158,10 @@ main {
     height: 100%;
 }
 
+#figma img:active {
+    cursor: grabbing;
+}
+
 .sliderGroup {
     display: flex;
     flex-direction: column;
