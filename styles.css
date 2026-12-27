@@ -11,7 +11,10 @@
 @import url('https://fonts.cdnfonts.com/css/lemonmilk');
 
 body {
-    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 200vh;
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     background-color: black;
@@ -73,6 +76,11 @@ p {
 }
 
 main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
     margin-top: 20vh;
 }
 
@@ -84,6 +92,10 @@ main {
     padding-bottom: 5vh;
     text-align: center;
     z-index: -1;
+}
+
+.page {
+    width: 100%;
 }
 
 .conHead {
@@ -106,14 +118,16 @@ main {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    max-width: 100%;
     padding: 2.5vh;
     row-gap: 1vh;
     background-color: #2b2b2b;
 }
 
-.conRow {
+.conRow, #figma {
     display: flex;
     justify-content: center;
+    width: 100%;
     gap: 1vh;
 }
 
@@ -124,6 +138,24 @@ main {
     border: 0.4vh solid #404040;
     background-color: #242424;
     box-shadow: 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+#figma a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: auto;
+}
+
+#figma img {
+    height: 97%;
+    padding: 1vh;
+    transition: 0.1s ease;
+}
+
+#figma img:hover {
+    height: 100%;
 }
 
 .sliderGroup {
